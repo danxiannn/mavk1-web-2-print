@@ -85,10 +85,10 @@ table, img, .item {
 
 /* 7. PAGE NUMBERS IN THE TABLE OF CONTENTS ─────────────── */
 
+/* 目录里的每一个链接后面都加页码 */
 .toc a::after {
   content: " — page " target-counter(attr(href), page);
 }
-
 
 /* 8. MORE OPTIONS TO TRY ───────────────────────────────── */
 
@@ -113,3 +113,11 @@ table, img, .item {
 /* Footnotes: write <span class="note">…</span> in your text
 .note { float: footnote; }
 */
+
+
+/* Custom styling print */
+
+.cover h1 {
+  font-size: 5rem;
+
+}

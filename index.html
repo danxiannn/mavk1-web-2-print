@@ -29,8 +29,8 @@
   <!-- The cover, written directly in HTML -->
   <section class="cover">
     <h1>BETWEEN EARTH & SKY</h1>
-    <h3>— A VISUAL ATLAS OF TIME</h3>
-    <p>How do we give shape to something we cannot see?</p>
+    <h3>— A Visual Atlas of Circular Time</h3>
+    <!-- <p>How do we give shape to something we cannot see?</p> -->
   </section>
 
   <!-- The table of contents: links to the chapters below (their id).
@@ -38,14 +38,20 @@
   <nav class="toc">
     <h2>Contents</h2>
     
-    <a href="#chapter-1">Mesuring Time</a>
+    <a href="#chapter-1">EARTH - Mesuring Time</a>
     <a class="toc-sub" href="#ch-1-01">01 - Sundials & Shadows</a>
-    <a class="toc-sub" href="#ch-1-02">02 - Water Clocks</a>
-    <a class="toc-sub" href="#ch-1-03">03 - Fire & Sand</a>
-    <a class="toc-sub" href="#ch-1-04">04 - Mechanical Time</a>
-    <a class="toc-sub" href="#ch-1-05">05 - Timepieces & Taste</a>
+    <a class="toc-sub" href="#ch-1-02">02 - Timepieces</a>
+    <a class="toc-sub" href="#ch-1-03">03 - Calendars & Cycles</a>
+    <a class="toc-sub" href="#ch-1-04">04 - Astronomical Instruments</a>
 
-    <a href="#chapter-2">Mapping the Sky</a>
+    <a href="#chapter-2">SKY - Mapping the Cosmos</a>
+    <a class="toc-sub" href="#ch-2-05">05 - The Sun, The Moon & The Stars</a>
+    <a class="toc-sub" href="#ch-2-06">06 - Celestial Maps</a>
+    <a class="toc-sub" href="#ch-2-07">07 - Cosmological Models</a>
+    <a class="toc-sub" href="#ch-2-08">08 - The Space Age</a>
+
+    <a href="#coda">CODA — Breaking the Circle</a>
+
   </nav>
   
   <!--
@@ -53,14 +59,23 @@
     data-src="…" tells script.js which file to put inside the <div>.
     -->
     <section class="intro" id="intro">
-      <h1>Introduction</h1>
-      <div data-src="content/intro.md"></div>
+      <h2>Introduction</h2>
+      <div data-src="content/en/intro.md"></div>
     </section>
 
     <section class="chapter" id="chapter-1">
     <!-- <h1>Mesuring Time</h1> -->
-    <div data-src="content/chapitre1.md"></div>
-  </section>
+    <div data-src="content/en/chapitre1.md"></div>
+    </section>
+
+    <section class="chapter" id="chapter-2">
+    <!-- <h1>Mapping the sky</h1> -->
+    <div data-src="content/en/chapitre2.md"></div>
+    </section>
+
+    <section class="chapter" id="coda">
+    <div data-src="content/en/coda.md"></div>
+    </section>
 
   <!-- Chapter 2: a Markdown file (.md)
   <section class="chapter" id="chapter-2">
@@ -75,10 +90,10 @@
   </section> -->
 
   <!-- Chapter 5: a piece of HTML (.html) -->
-  <section class="chapter" id="chapter-2">
-    <!-- <h1>Ut labore et dolore</h1> -->
-    <div data-src="content/page.html"></div>
-  </section>
+  <!-- <section class="chapter" id="chapter-5">
+    <h1>Ut labore et dolore</h1> -->
+    <!-- <div data-src="content/page.html"></div>
+  </section> -->
 
 </body>
 </html>

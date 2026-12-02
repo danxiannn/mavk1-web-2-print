@@ -129,21 +129,54 @@ function splitCSVLine(line) {
 function jsonToHTML(items) {
   let html = "";
   for (const item of items) {
+    // 1. 先把图注一行一行装进 caption
+    let caption = "";
+    caption += `<p class="legende">${item.legende}</p>`;
+    if (item.date) {
+      caption += `<p class="info">${item.date}</p>`;
+    }
+    if (item.culture) {
+      caption += `<p class="info">${item.culture}</p>`;
+    }
+    if (item.medium) {
+      caption += `<p class="info">${item.medium}</p>`;
+    }
+    if (item.dimensions) {
+      caption += `<p class="info">${item.dimensions}</p>`;
+    }
+    if (item.source) {
+      caption += `<p class="credit">${item.source}</p>`;
+    }
+    if (item.credit) {
+      caption += `<p class="credit">${item.credit}</p>`;
+    }
+    if (item.note) {
+      caption += `<p class="note">${item.note}</p>`;
+    }
+    if (item.link) {
+      caption += `<a href="${item.link}">View source</a>`;
+    }
+    // 2. 再把图片和装好的图注放进 figure
     html += `
       <figure class="figure">
         <img src="${item.url}" alt="${item.alt}">
-        <figcaption>
-          <p class="legende">${item.legende}</p>
-          <p class="date">${item.date}</p>
-          <p class="culture">${item.culture}</p>
-          <p class="medium">${item.medium}</p>
-          <p class="dimensions">${item.dimensions}</p>
-          <p class="source">${item.source}</p>
-          <p class="credit">${item.credit}</p>
-          <p class="number">${item.number}</p>
-          <p class="link"><a href="${item.link}" target="_blank">View source</a></p>
-        </figcaption>
+        <figcaption>${caption}</figcaption>
       </figure>`;
+    // html += `
+    //   <figure class="figure">
+    //     <img src="${item.url}" alt="${item.alt}">
+    //     <figcaption>
+    //       <p class="legende">${item.legende}</p>
+    //       <p class="date">${item.date}</p>
+    //       <p class="culture">${item.culture}</p>
+    //       <p class="medium">${item.medium}</p>
+    //       <p class="dimensions">${item.dimensions}</p>
+    //       <p class="source">${item.source}</p>
+    //       <p class="credit">${item.credit}</p>
+    //       <p class="number">${item.number}</p>
+    //       <p class="link"><a href="${item.link}" target="_blank">View source</a></p>
+    //     </figcaption>
+    //   </figure>`;
   }
   return html;
 }
